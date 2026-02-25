@@ -1,0 +1,4 @@
+*.log
+*.bak
+/database/*
+.DS_Store
